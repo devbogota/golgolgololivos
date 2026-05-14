@@ -1,0 +1,18 @@
+[17-Jun-2019 15:46:31 UTC] PHP Warning:  mysqli::mysqli(): MySQL server has gone away in /home/losolivo/public_html/tecnico/fichatecnica/includes/conect.php on line 7
+[17-Jun-2019 15:46:42 UTC] PHP Warning:  mysqli::mysqli(): Error while reading greeting packet. PID=3618 in /home/losolivo/public_html/tecnico/fichatecnica/includes/conect.php on line 7
+[17-Jun-2019 15:46:42 UTC] PHP Warning:  mysqli::mysqli(): (HY000/2006): MySQL server has gone away in /home/losolivo/public_html/tecnico/fichatecnica/includes/conect.php on line 7
+[17-Jun-2019 15:46:42 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 356
+[17-Jun-2019 15:55:15 UTC] PHP Warning:  mysqli::mysqli(): MySQL server has gone away in /home/losolivo/public_html/tecnico/fichatecnica/includes/conect.php on line 7
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::mysqli(): (HY000/2006): MySQL server has gone away in /home/losolivo/public_html/tecnico/fichatecnica/includes/conect.php on line 7
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 304
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 305
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 306
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 307
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 308
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 309
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 310
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 311
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 312
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 313
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 314
+[17-Jun-2019 15:55:48 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/losolivo/public_html/tecnico/fichatecnica/includes/send_email.php on line 315
